@@ -1,0 +1,9 @@
+project: savantenvs/switchfin
+target: lunasvg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lunasvg/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lunasvg
+    libfuzzer: true
+    timeout: 5

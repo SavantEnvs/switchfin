@@ -1,0 +1,9 @@
+project: savantenvs/switchfin
+target: jellyfin-json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/jellyfin-json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_jellyfin_json
+    libfuzzer: true
+    timeout: 5

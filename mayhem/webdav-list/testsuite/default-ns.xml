@@ -1,0 +1,1 @@
+<multistatus xmlns="DAV:"><response><href>/dav/</href><propstat><prop/></propstat></response><response><href>/dav/a%2Fb.txt</href><propstat><prop><getcontentlength>7</getcontentlength><resourcetype/></prop></propstat></response></multistatus>
